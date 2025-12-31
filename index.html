@@ -1,17 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <h1>GitHub Repository Finder</h1>
-    <select id="language-select" name="language-list">
-        <option>Select Language</option>
-        <option></option>
-        <option></option>
-    </select>
-    <script src="script.js"></script>
-</body>
+    <select id="languageSelect" name="language-list"></select>
+    <div id="mainBox">
+      <p id="messageBox">Please select a language</p>
+      <!-- <div id="repoBox">
+        <p id="repoName">driver.js</p>
+        <p id="repoDisc">some info</p>
+        <div id="repoExtra">
+          <div id="repoLangBox"><p id="repoLang">js</p></div>
+          <div id="repoStarsBox"><p id="repoStars">69</p></div>
+          <div id="repoForkBox"><p id="repoFork">67</p></div>
+          <div id="repoIssuesBox"><p id="repoIssues">41</p></div>
+        </div>
+      </div> -->
+    </div>
+    <button onclick="refresh()">refresh</button>
+    <script src="script.js" type="module"></script>
+  </body>
 </html>

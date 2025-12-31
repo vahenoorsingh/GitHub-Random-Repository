@@ -1,0 +1,16 @@
+#repoBox{
+    border: 2px black solid;
+    border-radius: 10px;
+    width: 250px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+#repoExtra{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+p{
+    margin: 5px;
+}
